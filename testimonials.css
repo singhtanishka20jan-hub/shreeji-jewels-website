@@ -1,0 +1,103 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+/* HEADER */
+header{
+  background:#fff;
+  border-bottom:1px solid #eee;
+}
+.navbar{
+  max-width:1200px;
+  margin:auto;
+  padding:15px 20px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+.logo{
+  font-size:22px;
+  font-weight:600;
+  color:#b88a44;
+}
+.nav-links a{
+  margin-left:18px;
+  text-decoration:none;
+  font-size:14px;
+  color:#444;
+}
+.nav-links a:hover,
+.nav-links .active{
+  color:#b88a44;
+}
+
+/* HERO */
+.testimonial-hero{
+  background:
+    linear-gradient(rgba(0,0,0,0.65),rgba(0,0,0,0.65)),
+    url("https://images.unsplash.com/photo-1605100804763-247f67b3557e")
+    center/cover no-repeat;
+  padding:120px 20px;
+  text-align:center;
+  color:#fff;
+}
+.testimonial-hero h1{
+  font-size:48px;
+}
+.testimonial-hero p{
+  margin-top:10px;
+  font-size:20px;
+}
+
+/* TESTIMONIALS */
+.testimonial-section{
+  padding:90px 10%;
+  background:#f7f5f1;
+}
+.testimonial-container{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:35px;
+}
+.testimonial-card{
+  background:#fff;
+  padding:40px 30px;
+  border-radius:20px;
+  box-shadow:0 15px 40px rgba(0,0,0,0.08);
+  position:relative;
+  transition:.3s;
+}
+.testimonial-card:hover{
+  transform:translateY(-8px);
+}
+.testimonial-card::before{
+  content:"“";
+  font-size:80px;
+  position:absolute;
+  top:-25px;
+  left:20px;
+  color:#b88a44;
+  opacity:.3;
+}
+.testimonial-card p{
+  font-size:17px;
+  color:#555;
+  line-height:1.7;
+}
+.testimonial-card h4{
+  margin-top:20px;
+  font-weight:500;
+  color:#b88a44;
+}
+
+/* FOOTER */
+footer{
+  background:#111;
+  color:#aaa;
+  text-align:center;
+  padding:25px 0;
+  font-size:14px;
+}

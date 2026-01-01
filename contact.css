@@ -1,0 +1,145 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+/* HEADER */
+header{
+  background:#fff;
+  border-bottom:1px solid #eee;
+}
+.navbar{
+  max-width:1200px;
+  margin:auto;
+  padding:15px 20px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+.logo{
+  font-size:22px;
+  font-weight:600;
+  color:#b88a44;
+}
+.nav-links a{
+  margin-left:18px;
+  text-decoration:none;
+  font-size:14px;
+  color:#444;
+}
+.nav-links a:hover,
+.nav-links .active{
+  color:#b88a44;
+}
+
+/* HERO */
+.contact-hero{
+  background:
+    linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+    url("https://images.unsplash.com/photo-1515562141207-7a88fb7ce338")
+    center/cover no-repeat;
+  padding:120px 20px;
+  text-align:center;
+  color:#fff;
+}
+.contact-hero h1{
+  font-size:48px;
+}
+.contact-hero p{
+  font-size:20px;
+  margin-top:10px;
+}
+
+/* CONTACT SECTION */
+.contact-section{
+  padding:90px 10%;
+  background:#faf7f2;
+  display:flex;
+  gap:50px;
+  flex-wrap:wrap;
+}
+
+.contact-info,
+.contact-form{
+  flex:1;
+  min-width:280px;
+  background:#fff;
+  padding:40px;
+  border-radius:20px;
+  box-shadow:0 15px 35px rgba(0,0,0,0.08);
+}
+
+.contact-info h2,
+.contact-form h2{
+  font-size:26px;
+  margin-bottom:15px;
+  color:#111;
+}
+
+.contact-info p{
+  font-size:15px;
+  color:#555;
+  margin-bottom:25px;
+}
+
+.info-box{
+  margin-bottom:18px;
+}
+.info-box strong{
+  color:#b88a44;
+  font-size:16px;
+}
+.info-box p{
+  margin-top:4px;
+  color:#444;
+}
+
+/* FORM */
+.contact-form form{
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+}
+.contact-form input,
+.contact-form textarea{
+  padding:14px 16px;
+  border-radius:10px;
+  border:1px solid #ddd;
+  font-size:15px;
+}
+.contact-form input:focus,
+.contact-form textarea:focus{
+  outline:none;
+  border-color:#b88a44;
+}
+.contact-form button{
+  margin-top:10px;
+  padding:14px;
+  background:#b88a44;
+  color:#fff;
+  border:none;
+  border-radius:30px;
+  font-size:15px;
+  cursor:pointer;
+}
+.contact-form button:hover{
+  background:#a07638;
+}
+
+/* FOOTER */
+footer{
+  background:#111;
+  color:#aaa;
+  text-align:center;
+  padding:25px 0;
+  font-size:14px;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+  .contact-section{
+    padding:60px 20px;
+  }
+}
